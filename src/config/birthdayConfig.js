@@ -1,0 +1,61 @@
+import { birthdayLetter } from './birthdayLetter';
+
+export const birthdayConfig = {
+  name: 'Eirah',
+  birthdayDate: null,
+  relationshipStart: { day: 10, month: 'November', year: null },
+  locations: {
+    from: { name: 'Bangalore', detail: 'India', latitude: 12.9716, longitude: 77.5946, timeZone: 'Asia/Kolkata' },
+    to: { name: 'Maldives', reference: 'Malé', latitude: 4.17521, longitude: 73.50916, timeZone: 'Indian/Maldives' },
+  },
+  timeline: [
+    { id: 'first-text', date: '10 November', title: 'Our first conversation.' },
+    { id: 'together', date: '10 November', title: 'The day we became us.' },
+  ],
+  photos: [
+    { id: 'one', file: 'photo-01.jpg', caption: 'A little piece of us', alt: 'A personal photo of us', note: 'Some things are worth keeping close.' },
+    { id: 'two', file: 'photo-02.jpg', caption: 'For your eyes', alt: 'A photo chosen for Eirah' },
+    { id: 'three', file: 'photo-03.jpg', caption: 'Something to keep', alt: 'A photo saved for Eirah', note: 'I hope this makes you smile.' },
+    { id: 'four', file: 'photo-04.jpg', caption: 'A moment for us', alt: 'A photo from our scrapbook' },
+    { id: 'five', file: 'photo-05.jpg', caption: 'A small favourite', alt: 'A favourite photo in our scrapbook' },
+    { id: 'six', file: 'photo-06.jpg', caption: 'Close to my heart', alt: 'A keepsake photo for Eirah' },
+  ],
+  reasons: [
+    { id: 'smile', text: 'Your smile.' },
+    { id: 'ordinary', text: 'The way you make ordinary days feel special.' },
+    { id: 'important', text: 'How quickly you became important to me.' },
+    { id: 'talk', text: 'Being able to talk to you.' },
+    { id: 'you', text: 'Simply being you.' },
+  ],
+  messages: {
+    intro: ["Somewhere between Bangalore and the Maldives…", "There's someone I wish I could be beside today."],
+    november: ['We started with a text.', 'And somehow, before that day was even over… we became us.'],
+    distance: ['There are a lot of kilometres between us.', "But somehow you've never felt far from my heart."],
+    sameSky: ['Different places.', 'Under the same sky.', 'Still thinking about you.'],
+    missYou: 'Find the moon if it’s out. I like knowing there’s a little piece of the sky we can share.',
+    lilies: { before: "If I could be there today, I'd bring you these myself.", after: 'Until I can give you real ones.' },
+    wish: [
+      "If distance wasn't a thing today…",
+      "I'd be there beside you.",
+      "I'd bring you your favourite lilies.",
+      "I'd make sure you smiled.",
+      "But since I can't be there…",
+      'I made this for you.',
+    ],
+    birthday: 'To my favourite person, from Bangalore to the Maldives.',
+    candle: 'Happy birthday, my love. I hope your wish comes true.',
+    final: ['10 November gave me something I never expected.', 'You.', 'Until there are no miles between us.'],
+    love: 'I love you, Eirah. From every place I am to wherever you are.',
+  },
+  hidden: {
+    star: 'If you find the brightest one, keep it. It’s yours tonight.',
+    lily: 'You have a way of making everything feel softer.',
+    from: 'Bangalore. Thinking of you from here.',
+    to: 'A little heart for you, all the way across the ocean.',
+    heart: 'One heart could never hold all of it.',
+    cat: 'A little pawprint from a very good birthday guest. ♡',
+  },
+  letter: birthdayLetter,
+  music: { file: 'birthday-song.mp3', playOnEntrance: true, loop: true, volume: 0.45 },
+  animation: { ambient: true, parallax: true },
+};
