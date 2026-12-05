@@ -104,7 +104,7 @@ export default function MemoriesScreen({ availablePhotos }) {
   return (
     <Scene id="memories" className="memories" art={<div className="fairy-lights" aria-hidden="true" />}>
       {(heading) => <>
-        <ChapterHeading id={heading} title="A few pieces" accent="of us." />
+        <ChapterHeading id={heading} title="A few pictures" accent="of you." />
         {photos.length > 0 && <>
           <div className="scrapbook" data-reveal>
             <div className="gallery-rail" ref={rail} onScroll={onScroll} aria-label="Swipeable scrapbook">
