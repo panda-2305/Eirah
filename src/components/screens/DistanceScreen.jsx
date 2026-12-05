@@ -11,7 +11,7 @@ import Surprise from '../common/Surprise';
 const { from, to } = config.locations;
 const start = project(from);
 const end = project(to);
-const curve = `M ${start.x} ${start.y} Q ${Math.min(start.x, end.x) - 41} ${(start.y + end.y) / 2} ${end.x} ${end.y}`;
+const routePath = `M ${start.x} ${start.y} L ${end.x} ${end.y}`;
 const distance = new Intl.NumberFormat('en-IN').format(Math.round(straightLineKm(from, to)));
 
 function RouteMap() {
@@ -38,13 +38,15 @@ function RouteMap() {
   const markers = [[from, start, config.hidden.from], [to, end, config.hidden.to]];
   return (
     <div ref={scope} className="route-map">
-      <img src={assetPath('maps/indian-ocean.svg')} alt="North-up map of southern India, Sri Lanka, and the Maldives island chain" width={mapFrame.width} height={mapFrame.height} loading="lazy" />
+      <img src={assetPath('maps/indian-ocean.svg')} alt={`North-up map of southern India and Sri Lanka. The route runs from ${from.name} southeast to ${to.reference}.`} width={mapFrame.width} height={mapFrame.height} loading="lazy" />
       <svg className="map-overlay" viewBox={`0 0 ${mapFrame.width} ${mapFrame.height}`} aria-hidden="true">
-        <text x="206" y="60">INDIA</text>
-        <text x="234" y="210">SRI LANKA</text>
-        <text x="124" y="335" className="ocean-label">I N D I A N  O C E A N</text>
-        <path className="route-shadow" d={curve} />
-        <path className="route-line" ref={route} d={curve} />
+        <text x="190" y="58">INDIA</text>
+        <text x="288" y="290">SRI LANKA</text>
+        <text x="34" y="376" className="ocean-label">I N D I A N  O C E A N</text>
+        <path className="route-shadow" d={routePath} />
+        <path className="route-line" ref={route} d={routePath} />
+        <text x={start.x + 14} y={start.y - 7}>{from.name}</text>
+        <text x={end.x - 14} y={end.y + 3} textAnchor="end">{to.reference}</text>
         <g ref={traveler} transform={`translate(${start.x} ${start.y})`} className="map-traveler">
           <path d="M0 4S-6 0-6-3A3.2 3.2 0 0 1 0-4 3.2 3.2 0 0 1 6-3C6 0 0 4 0 4Z" />
         </g>

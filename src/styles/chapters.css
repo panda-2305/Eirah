@@ -132,7 +132,7 @@
 .map-pin { position: absolute; translate: -50% -50%; }
 .map-pin:has(button[aria-expanded="true"]) { z-index: 5; }
 .map-pin .surprise-button { border: 0; background: transparent; }
-.map-pin .surprise-note { translate: 0; left: min(-12px, -12%); top: 40px; }
+.map-pin .surprise-note { top: 40px; }
 .map-dot {
   width: 12px;
   height: 12px;

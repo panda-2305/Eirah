@@ -8,22 +8,22 @@ import { assetPath } from '../../utils/assets';
 import { ChapterHeading, Scene } from '../common/Scene';
 
 const clockLocations = [
-  { location: config.locations.from, scene: 'bangalore.svg', offset: '+05:30' },
-  { location: config.locations.to, scene: 'maldives.svg', offset: '+05:00' },
+  { location: config.locations.from, scene: 'bangalore.svg' },
+  { location: config.locations.to, scene: 'sri-lanka.svg' },
 ].map((city) => ({ ...city, format: localClock(city.location.timeZone) }));
 
 function NightClocks() {
   const now = useClock();
   return (
     <div className="night-clocks" data-reveal>
-      {clockLocations.map(({ location, format, scene, offset }) => {
+      {clockLocations.map(({ location, format, scene }) => {
         const time = format.format(now);
         return (
           <div className="clock-card" key={location.name} data-line>
             <img src={assetPath(`backgrounds/${scene}`)} alt="" width="150" height="138" loading="lazy" />
             <div className="clock-readout">
               <p>{location.name}</p>
-              <time dateTime={time + offset} aria-label={`Current local time in ${location.name}: ${time}`}>{time}</time>
+              <time dateTime={now.toISOString()} aria-label={`Current local time in ${location.name}: ${time}`}>{time}</time>
             </div>
           </div>
         );

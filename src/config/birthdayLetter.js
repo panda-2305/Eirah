@@ -10,7 +10,7 @@ export const birthdayLetter = {
 
   "I wish I could be there beside you today, holding you in my arms, kissing your forehead, annoying you with my endless kisses and watching that beautiful smile of yours while you cut your birthday cake. I wish I could bring you a big bouquet of lilies and give you the longest, warmest hug ever. 🫂💐",
 
-  "Even though I'm here in Bangalore and you're there in the Maldives, my heart is always with you, baby. No matter how many kilometres separate us, there isn't a distance big enough to change how much I love you. 🥺❤️",
+  "Even though I'm here in Bangalore and you're there in Sri Lanka, my heart is always with you, baby. No matter how many kilometres separate us, there isn't a distance big enough to change how much I love you. 🥺❤️",
 
   "November 10 will always be one of my favourite dates because that's the day we started texting and became something special. Who knew that a simple conversation would bring someone so precious into my life? If I could go back in time, I would choose you all over again, without a second thought. ♾️💗",
 
@@ -20,7 +20,7 @@ export const birthdayLetter = {
 
   "One day, honey, there won't be any distance between us. No more wishing I could hug you through a screen, no more missing you from miles away. Just you and me, celebrating birthdays together, going on silly little dates, buying you lilies, petting cute cats and making beautiful memories. 🌷🐈💕",
 
-  "Until then, I'm sending you unlimited virtual hugs, forehead kisses, cheek kisses and all my love from Bangalore to the Maldives. 🫂💋",
+  "Until then, I'm sending you unlimited virtual hugs, forehead kisses, cheek kisses and all my love from Bangalore to Sri Lanka. 🫂💋",
 
   "Thank you for coming into my life, baby. Thank you for being someone who makes my ordinary days feel special. I may not always find the perfect words to express my feelings, but I hope you never forget how much you mean to me.",
 
@@ -36,7 +36,7 @@ export const birthdayLetter = {
 
   "Happy birthday, my Eirah. ❤️",
 
-  "From Bangalore to the Maldives, with all my heart. 🌍💌",
+  "From Bangalore to Sri Lanka, with all my heart. 🌍💌",
 
   "Forever yours,",
 

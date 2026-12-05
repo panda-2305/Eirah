@@ -6,7 +6,7 @@ export const birthdayConfig = {
   relationshipStart: { day: 10, month: 'November', year: null },
   locations: {
     from: { name: 'Bangalore', detail: 'India', latitude: 12.9716, longitude: 77.5946, timeZone: 'Asia/Kolkata' },
-    to: { name: 'Maldives', reference: 'Malé', latitude: 4.17521, longitude: 73.50916, timeZone: 'Indian/Maldives' },
+    to: { name: 'Sri Lanka', reference: 'Colombo', latitude: 6.93548, longitude: 79.84868, timeZone: 'Asia/Colombo' },
   },
   timeline: [
     { id: 'first-text', date: '10 November', title: 'Our first conversation.' },
@@ -28,7 +28,7 @@ export const birthdayConfig = {
     { id: 'you', text: 'Simply being you.' },
   ],
   messages: {
-    intro: ["Somewhere between Bangalore and the Maldives…", "There's someone I wish I could be beside today."],
+    intro: ["Somewhere between Bangalore and Sri Lanka…", "There's someone I wish I could be beside today."],
     november: ['We started with a text.', 'And somehow, before that day was even over… we became us.'],
     distance: ['There are a lot of kilometres between us.', "But somehow you've never felt far from my heart."],
     sameSky: ['Different places.', 'Under the same sky.', 'Still thinking about you.'],
@@ -42,7 +42,7 @@ export const birthdayConfig = {
       "But since I can't be there…",
       'I made this for you.',
     ],
-    birthday: 'To my favourite person, from Bangalore to the Maldives.',
+    birthday: 'To my favourite person, from Bangalore to Sri Lanka.',
     candle: 'Happy birthday, my love. I hope your wish comes true.',
     final: ['10 November gave me something I never expected.', 'You.', 'Until there are no miles between us.'],
     love: 'I love you, Eirah. From every place I am to wherever you are.',

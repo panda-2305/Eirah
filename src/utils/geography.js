@@ -1,5 +1,5 @@
 // Match the preprojected Natural Earth artwork in public/assets/maps/indian-ocean.svg.
-export const mapFrame = { width: 360, height: 400, west: 70.3, north: 17.15, scale: 21.5, standardLatitude: 8 };
+export const mapFrame = { width: 360, height: 400, west: 74.1, north: 15.9, scale: 36, standardLatitude: 8 };
 const radians = (degrees) => degrees * Math.PI / 180;
 
 export function project({ latitude, longitude }) {
